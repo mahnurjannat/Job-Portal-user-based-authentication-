@@ -1,0 +1,29 @@
+<nav>
+    <div class="logo">MyWebsite</div>
+    <ul class="nav-links">
+        <li><a href="{% url 'homepage' %}">Home</a></li>
+        <li><a href="#">Available Jobs</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+
+       
+       {% if user.user_type == 'recruiter' %}
+       <li><a href="#">Job Seeker's List</a></li>
+       <li><a href="#">Job Seeker's Info</a></li>
+       {% endif %}
+
+       {% if user.user_type == 'job_seeker' %}
+       <li><a href="#">Company List</a></li>
+       <li><a href="#">Own Info</a></li>
+       {% endif %}
+        
+
+        <li><a href="{% url 'logoutpage' %}">Logout</a></li>
+    </ul>
+    <div class="burger">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+</nav>

@@ -1,0 +1,12 @@
+{% extends 'master/base.html' %}
+
+
+{% block content %}
+
+{% include 'master/messages.html' %}
+
+<h1>Welcome,{{user.full_name}}</h1>
+<p>{{user.username}}</p>
+<p>{{user.user_type}}</p>
+        
+{% endblock content %}
